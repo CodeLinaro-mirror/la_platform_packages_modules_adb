@@ -251,6 +251,10 @@ void check_main_thread() {
     fdevent_get_ambient()->CheckMainThread();
 }
 
+void fdevent_check_looper() {
+    check_main_thread();
+}
+
 void fdevent_terminate_loop() {
     fdevent_get_ambient()->TerminateLoop();
 }

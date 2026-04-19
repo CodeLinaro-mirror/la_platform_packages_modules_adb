@@ -151,6 +151,7 @@ void check_main_thread();
 
 // Queue an operation to run on the main thread.
 void fdevent_run_on_main_thread(std::function<void()> fn);
+void fdevent_check_looper();
 
 // The following functions are used only for tests.
 void fdevent_terminate_loop();
